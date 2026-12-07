@@ -1,0 +1,29 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "../day_interface.h"
+
+
+char* p1(char** data, int rows){
+    for(size_t i = 0; i < rows; i++){
+
+    }
+
+    char* val = malloc(50);
+    sprintf(val, "%ld", -1L);
+    return val;
+}
+
+char* p2(char** data, int rows){
+    for(size_t i = 0; i < rows; i++){
+
+    }
+
+    char* val = malloc(50);
+    sprintf(val, "%ld", -1L);
+    return val;
+}
+
+char* day(){
+    return "x";
+}

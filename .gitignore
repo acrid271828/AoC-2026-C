@@ -1,0 +1,7 @@
+# executables
+run/*
+
+# personal data files
+*.txt
+!*_test.txt
+!*_template.txt
