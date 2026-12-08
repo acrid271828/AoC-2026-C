@@ -39,9 +39,10 @@ mkday() {
 	cd "_day$1"
 	touch "day$1.c"
     touch "day$1.txt"
-    touch "day$($1)_test.txt"
+    touch "day$1_test.txt"
 	cat "../day_template.txt" > "day$1.c"
     sed -i "s/return \"x\"/return \"$1\"/" day$1.c
+    cd ".."
 }
 ```
 
